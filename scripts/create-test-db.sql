@@ -1,0 +1,1 @@
+CREATE DATABASE cpns_test;

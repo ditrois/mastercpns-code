@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["sin1"],
+  "buildCommand": "pnpm build",
+  "crons": [
+    {
+      "path": "/api/cron/daily-reminder",
+      "schedule": "0 12 * * *"
+    }
+  ]
+}
